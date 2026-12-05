@@ -13,12 +13,31 @@ media/
 
 # Environments
 .env
+.env.*
+!.env.example
 .venv
 env/
 venv/
 ENV/
 env.bak/
 venv.bak/
+
+# User uploads
+uploads/
+
+# IDE and editor files
+.idea/
+*.swp
+*.swo
+*~
+*.bak
+*.orig
+*.tmp
+
+# Python tooling
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
 
 # Antigravity/Gemini
 .antigravityignore
